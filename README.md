@@ -1,0 +1,1 @@
+This project explains how a Library Management System works by connecting books, members, and publishers. It shows how books are issued and returned using ER diagrams, how the system is structured using UML classes, and how the workflow operates from user request to book issue. Overall, it combines database design, object-oriented concepts, and system flow in a simple way.
